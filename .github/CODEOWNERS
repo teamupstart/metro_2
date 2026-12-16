@@ -11,3 +11,6 @@ Pipfile.lock            @teamupstart/infosec
 poetry.lock             @teamupstart/infosec
 versions.properties     @teamupstart/infosec
 **/.yarn/cache/**       @teamupstart/infosec
+
+# Infosec for CODEOWNERS file changes
+CODEOWNERS              @teamupstart/infosec @teamupstart/repo-automation
